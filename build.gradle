@@ -73,14 +73,7 @@ dependencies {
     implementation 'thedarkcolour:kotlinforforge-neoforge:5.3.0'
 
 
-    implementation files("${rootProject.rootDir}/libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-64.jar")
-    implementation files("${rootProject.rootDir}/libs/paucal-0.7.1-pre-27+1.21.1-neoforge.jar")
-    implementation files("${rootProject.rootDir}/libs/architectury-13.0.11-neoforge.jar")
-    implementation files("${rootProject.rootDir}/libs/Patchouli-1.21.1-93-NEOFORGE.jar")
-    implementation files("${rootProject.rootDir}/libs/cloth-config-15.0.140-neoforge.jar")
-    implementation files("${rootProject.rootDir}/libs/inline-neoforge-1.21.1-1.2.2.jar")
-    implementation files("${rootProject.rootDir}/libs/caelus-neoforge-7.0.1+1.21.1.jar")
-    implementation files("${rootProject.rootDir}/libs/hexpose-1.0.1-neoforge.jar")
+    implementation fileTree(dir: "${rootProject.rootDir}/libs", include: "*.jar")
 }
 tasks.named('jar') {
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
