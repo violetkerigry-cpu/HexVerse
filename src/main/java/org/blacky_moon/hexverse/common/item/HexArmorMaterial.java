@@ -26,7 +26,7 @@ public class HexArmorMaterial {
         });
         ResourceLocation texture = ResourceLocation.fromNamespaceAndPath("hexverse", "hex_armor");
         List<ArmorMaterial.Layer> layers = List.of(new ArmorMaterial.Layer(texture));
-        Supplier<Ingredient> repairIngredient = () -> Ingredient.of(HexItems.CHARGED_AMETHYST);
+        Supplier<Ingredient> repairIngredient = () -> Ingredient.of(HexItems.CHARGED_AMETHYST.get());
         Holder<SoundEvent> equipSound = SoundEvents.ARMOR_EQUIP_DIAMOND;
         return new ArmorMaterial(
                 defenseMap,

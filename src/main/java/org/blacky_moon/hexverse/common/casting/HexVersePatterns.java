@@ -15,7 +15,7 @@ public class HexVersePatterns {
     private static void register(RegisterEvent.RegisterHelper<ActionRegistryEntry> helper, String name, String signature, HexDir startDir, Action action) {
         helper.register(
                 ResourceLocation.fromNamespaceAndPath(HexVerseMain.MOD_ID, name),
-                new ActionRegistryEntry(HexPattern.fromAngles(signature, startDir), action)
+                new ActionRegistryEntry(HexPattern.fromAngleString(signature, startDir), action)
         );
     }
 }

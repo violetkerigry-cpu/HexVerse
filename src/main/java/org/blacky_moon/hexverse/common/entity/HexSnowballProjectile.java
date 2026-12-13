@@ -7,6 +7,7 @@ import at.petrak.hexcasting.api.casting.iota.EntityIota;
 import at.petrak.hexcasting.api.casting.iota.Iota;
 import at.petrak.hexcasting.api.casting.iota.Vec3Iota;
 import at.petrak.hexcasting.api.pigment.FrozenPigment;
+import at.petrak.hexcasting.api.utils.TreeList;
 import at.petrak.hexcasting.common.lib.HexDataComponents;
 import at.petrak.hexcasting.xplat.IXplatAbstractions;
 import miyucomics.hexpose.iotas.IdentifierIota;
@@ -230,9 +231,9 @@ public class HexSnowballProjectile extends ThrowableItemProjectile {
 
             CastingVM vm = new CastingVM(
                     new CastingImage(
-                            initialStack, 0, new ArrayList<>(),
+                            TreeList.from(initialStack), 0, TreeList.empty(),
                             false, false, 0L,
-                            new CompoundTag()
+                            java.util.Map.of()
                     ),
                     env
             );

@@ -38,7 +38,7 @@ public class BaseAmethystItem {
 
         @Override
         public @NotNull Ingredient getRepairIngredient() {
-            return Ingredient.of(HexItems.CHARGED_AMETHYST);
+            return Ingredient.of(HexItems.CHARGED_AMETHYST.get());
         }
     };
 

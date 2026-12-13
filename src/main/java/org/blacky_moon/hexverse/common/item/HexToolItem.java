@@ -122,7 +122,7 @@ public abstract class HexToolItem extends Item implements HexHolderItem {
                 color = 0xFFFFFF;
             }
 
-            Component evalRune = PatternIota.display(HexActions.EVAL.prototype());
+            Component evalRune = PatternIota.display(HexActions.EVAL.value().prototype());
             Component coloredRune = evalRune.copy()
                     .withStyle(style -> style.withColor(color));
             tooltip.add(coloredRune);

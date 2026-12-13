@@ -5,6 +5,7 @@ import at.petrak.hexcasting.api.casting.eval.vm.CastingImage
 import at.petrak.hexcasting.api.casting.eval.vm.CastingVM
 import at.petrak.hexcasting.api.casting.iota.*
 import at.petrak.hexcasting.api.misc.MediaConstants
+import at.petrak.hexcasting.api.utils.TreeList
 import at.petrak.hexcasting.api.pigment.FrozenPigment
 import at.petrak.hexcasting.xplat.IXplatAbstractions
 import miyucomics.hexpose.iotas.IdentifierIota
@@ -137,11 +138,11 @@ class HexArmorEventHandler {
 
                 CastingVM(
                     CastingImage(
-                        initialStack, 0, ArrayList(),
+                        TreeList.from(initialStack), 0, TreeList.empty(),
                         escapeNext = false,
                         simulateNext = false,
                         opsConsumed = 0L,
-                        userData = net.minecraft.nbt.CompoundTag()
+                        components = emptyMap()
                     ),
                     env
                 ).queueExecuteAndWrapIotas(spell, caster.serverLevel())

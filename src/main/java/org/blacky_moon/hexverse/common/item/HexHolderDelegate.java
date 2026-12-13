@@ -80,7 +80,7 @@ public record HexHolderDelegate(long maxMedia) implements HexHolder {
 
     public void appendHoverText(ItemStack stack, List<Component> tooltip) {
         if (hasHex(stack)) {
-            Component evalRune = PatternIota.display(HexActions.EVAL.prototype());
+            Component evalRune = PatternIota.display(HexActions.EVAL.value().prototype());
             Component coloredRune = evalRune.copy()
                     .withStyle(style -> style.withColor(0x9B59B6));
             tooltip.add(coloredRune);
